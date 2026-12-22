@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" role="img" aria-label="Your icon starts runapk, which starts Google&#x27;s emulator and uses adb to open apps in Android. Settings and phone storage live in the .runapk folder.">
+<rect x="0" y="0" width="1200" height="540" rx="20" fill="#F5F1E8"/>
+<text x="60" y="66" font-size="30" fill="#15171C" font-weight="700" text-anchor="start" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">What runs, and who made it</text>
+<rect x="560" y="104" width="580" height="400" rx="16" fill="none" stroke="#5B606B" stroke-width="2" stroke-dasharray="7 7"/>
+<text x="584" y="138" font-size="18" fill="#5B606B" font-weight="600" text-anchor="start" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">Google&#x27;s Android SDK, installed by you</text>
+<rect x="60" y="160" width="170" height="118" rx="12" fill="#FFFFFF" stroke="#15171C" stroke-width="2"/>
+<text x="82" y="200" font-size="24" fill="#15171C" font-weight="700" text-anchor="start" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">Your icon</text>
+<text x="82" y="230" font-size="18" fill="#5B606B" font-weight="400" text-anchor="start" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">or a terminal</text>
+<rect x="300" y="160" width="200" height="118" rx="12" fill="#FF5A36" stroke="#15171C" stroke-width="2"/>
+<text x="322" y="200" font-size="24" fill="#15171C" font-weight="700" text-anchor="start" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">runapk</text>
+<text x="322" y="230" font-size="18" fill="#15171C" font-weight="400" text-anchor="start" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">a 0.3 MB program,</text>
+<text x="322" y="257" font-size="18" fill="#15171C" font-weight="400" text-anchor="start" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">gone once it&#x27;s done</text>
+<rect x="590" y="160" width="230" height="118" rx="12" fill="#FFFFFF" stroke="#15171C" stroke-width="2"/>
+<text x="612" y="200" font-size="24" fill="#15171C" font-weight="700" text-anchor="start" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">emulator</text>
+<text x="612" y="230" font-size="18" fill="#5B606B" font-weight="400" text-anchor="start" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">the virtual phone</text>
+<text x="612" y="257" font-size="18" fill="#5B606B" font-weight="400" text-anchor="start" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">and its window</text>
+<rect x="590" y="340" width="230" height="118" rx="12" fill="#FFFFFF" stroke="#15171C" stroke-width="2"/>
+<text x="612" y="380" font-size="24" fill="#15171C" font-weight="700" text-anchor="start" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">adb</text>
+<text x="612" y="410" font-size="18" fill="#5B606B" font-weight="400" text-anchor="start" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">installs and opens</text>
+<text x="612" y="437" font-size="18" fill="#5B606B" font-weight="400" text-anchor="start" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">apps on the phone</text>
+<rect x="890" y="160" width="226" height="298" rx="12" fill="#15171C" stroke="#15171C" stroke-width="2"/>
+<text x="912" y="200" font-size="24" fill="#F5F1E8" font-weight="700" text-anchor="start" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">Android 15</text>
+<text x="912" y="230" font-size="18" fill="#C9C4B8" font-weight="400" text-anchor="start" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">with the Play Store</text>
+<rect x="912" y="262" width="182" height="48" rx="10" fill="#2E323C"/>
+<text x="930" y="293" font-size="19" fill="#F5F1E8" font-weight="400" text-anchor="start" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">Instagram</text>
+<rect x="912" y="320" width="182" height="48" rx="10" fill="#2E323C"/>
+<text x="930" y="351" font-size="19" fill="#F5F1E8" font-weight="400" text-anchor="start" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">your other apps</text>
+<rect x="60" y="340" width="440" height="118" rx="12" fill="#E9E2D2" stroke="#15171C" stroke-width="2"/>
+<text x="82" y="380" font-size="24" fill="#15171C" font-weight="700" text-anchor="start" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">.runapk, in your home folder</text>
+<text x="82" y="410" font-size="18" fill="#5B606B" font-weight="400" text-anchor="start" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">settings.ini: memory, cores, screen size</text>
+<text x="82" y="437" font-size="18" fill="#5B606B" font-weight="400" text-anchor="start" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">avd: the phone&#x27;s storage and saved state</text>
+<path d="M230 219 L300 219" fill="none" stroke="#15171C" stroke-width="2.5"/><path d="M289 212 L300 219 L289 226" fill="none" stroke="#15171C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M500 219 L590 219" fill="none" stroke="#15171C" stroke-width="2.5"/><path d="M579 212 L590 219 L579 226" fill="none" stroke="#15171C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M820 219 L890 219" fill="none" stroke="#15171C" stroke-width="2.5"/><path d="M879 212 L890 219 L879 226" fill="none" stroke="#15171C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M500 250 L545 250 L545 399 L590 399" fill="none" stroke="#15171C" stroke-width="2.5"/><path d="M579 392 L590 399 L579 406" fill="none" stroke="#15171C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M820 399 L890 399" fill="none" stroke="#15171C" stroke-width="2.5"/><path d="M879 392 L890 399 L879 406" fill="none" stroke="#15171C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M400 278 L400 340" fill="none" stroke="#15171C" stroke-width="2.5"/><path d="M393 329 L400 340 L407 329" fill="none" stroke="#15171C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

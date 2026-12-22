@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 410" role="img" aria-label="Opening an app wakes the phone if it is asleep, then opens the app or its Play Store page">
+<rect x="0" y="0" width="1200" height="410" rx="20" fill="#F5F1E8"/>
+<text x="60" y="66" font-size="30" fill="#15171C" font-weight="700" text-anchor="start" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">What happens when you open an app</text>
+<rect x="60" y="196" width="180" height="76" rx="12" fill="#FFFFFF" stroke="#15171C" stroke-width="2"/>
+<text x="150.0" y="242" font-size="21" fill="#15171C" font-weight="600" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">Click the icon</text>
+<rect x="300" y="196" width="190" height="76" rx="12" fill="#FFFFFF" stroke="#15171C" stroke-width="2"/>
+<text x="395.0" y="242" font-size="21" fill="#15171C" font-weight="600" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">Phone awake?</text>
+<rect x="580" y="110" width="270" height="76" rx="12" fill="#FFFFFF" stroke="#15171C" stroke-width="2"/>
+<text x="715.0" y="144" font-size="21" fill="#15171C" font-weight="600" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">Wake it</text>
+<text x="715.0" y="169" font-size="17" fill="#5B606B" font-weight="400" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">about 5 s from its saved state</text>
+<rect x="580" y="282" width="270" height="76" rx="12" fill="#FFFFFF" stroke="#15171C" stroke-width="2"/>
+<text x="715.0" y="316" font-size="21" fill="#15171C" font-weight="600" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">Use it as it is</text>
+<text x="715.0" y="341" font-size="17" fill="#5B606B" font-weight="400" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">about half a second</text>
+<rect x="930" y="110" width="210" height="76" rx="12" fill="#15171C" stroke="#15171C" stroke-width="2"/>
+<text x="1035.0" y="144" font-size="21" fill="#F5F1E8" font-weight="600" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">Installed</text>
+<text x="1035.0" y="169" font-size="17" fill="#C9C4B8" font-weight="400" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">the app opens</text>
+<rect x="930" y="282" width="210" height="76" rx="12" fill="#15171C" stroke="#15171C" stroke-width="2"/>
+<text x="1035.0" y="316" font-size="21" fill="#F5F1E8" font-weight="600" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">Not installed</text>
+<text x="1035.0" y="341" font-size="17" fill="#C9C4B8" font-weight="400" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">its Play Store page opens</text>
+<path d="M240 234 L300 234" fill="none" stroke="#15171C" stroke-width="2.5"/><path d="M289 227 L300 234 L289 241" fill="none" stroke="#15171C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M490 234 L530 234 L530 148 L580 148" fill="none" stroke="#15171C" stroke-width="2.5"/><path d="M569 141 L580 148 L569 155" fill="none" stroke="#15171C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M490 234 L530 234 L530 320 L580 320" fill="none" stroke="#15171C" stroke-width="2.5"/><path d="M569 313 L580 320 L569 327" fill="none" stroke="#15171C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="520" y="140" font-size="18" fill="#5B606B" font-weight="600" text-anchor="end" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">no</text>
+<text x="520" y="340" font-size="18" fill="#5B606B" font-weight="600" text-anchor="end" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">yes</text>
+<path d="M850 148 H890 V320 M850 320 H890" fill="none" stroke="#15171C" stroke-width="2.5"/>
+<path d="M890 148 L930 148" fill="none" stroke="#15171C" stroke-width="2.5"/><path d="M919 141 L930 148 L919 155" fill="none" stroke="#15171C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M890 320 L930 320" fill="none" stroke="#15171C" stroke-width="2.5"/><path d="M919 313 L930 320 L919 327" fill="none" stroke="#15171C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

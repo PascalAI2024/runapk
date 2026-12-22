@@ -1,0 +1,31 @@
+name: Release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+
+jobs:
+  build:
+    strategy:
+      matrix:
+        include:
+          - { os: windows-latest, target: x86_64-pc-windows-msvc, name: runapk-windows.zip }
+          - { os: ubuntu-22.04, target: x86_64-unknown-linux-gnu, name: runapk-linux.tar.gz }
+          - { os: macos-latest, target: aarch64-apple-darwin, name: runapk-mac-apple-chip.tar.gz }
+          - { os: macos-latest, target: x86_64-apple-darwin, name: runapk-mac-intel.tar.gz }
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - run: rustup target add ${{ matrix.target }}
+      - run: cargo test && cargo build --release --target ${{ matrix.target }}
+      - run: |
+          cd target/${{ matrix.target }}/release
+          if [ "$RUNNER_OS" = Windows ]; then 7z a "${{ matrix.name }}" runapk.exe; else tar czf "${{ matrix.name }}" runapk; fi
+          gh release create "$GITHUB_REF_NAME" --verify-tag --generate-notes || true
+          gh release upload "$GITHUB_REF_NAME" "${{ matrix.name }}" --clobber

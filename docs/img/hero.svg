@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" role="img" aria-label="RunAPK: Android apps on your computer, opened from their own icon">
+<rect x="0" y="0" width="1200" height="500" rx="20" fill="#15171C"/>
+<text x="80" y="190" font-size="104" fill="#F5F1E8" font-weight="700" text-anchor="start" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">RunAPK</text>
+<text x="84" y="250" font-size="32" fill="#C9C4B8" font-weight="400" text-anchor="start" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">Android apps on your computer,</text>
+<text x="84" y="294" font-size="32" fill="#C9C4B8" font-weight="400" text-anchor="start" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">opened from their own icon.</text>
+<rect x="84" y="342" width="420" height="62" rx="10" fill="#23262E"/>
+<text x="108" y="382" font-size="24" fill="#FF5A36" font-weight="700" text-anchor="start" font-family="ui-monospace,'Cascadia Mono',Consolas,Menlo,monospace">$</text>
+<text x="136" y="382" font-size="24" fill="#F5F1E8" font-weight="400" text-anchor="start" font-family="ui-monospace,'Cascadia Mono',Consolas,Menlo,monospace">runapk open instagram</text>
+<rect x="640" y="78" width="480" height="344" rx="16" fill="#23262E"/>
+<rect x="640" y="390" width="480" height="32" rx="0" fill="#2E323C"/>
+<rect x="664" y="397" width="18" height="18" rx="4" fill="#454A57"/>
+<rect x="698" y="397" width="18" height="18" rx="4" fill="#454A57"/>
+<rect x="732" y="397" width="18" height="18" rx="4" fill="#454A57"/>
+<rect x="766" y="397" width="18" height="18" rx="4" fill="#454A57"/>
+<rect x="672" y="108" width="56" height="56" rx="13" fill="#343945"/>
+<rect x="672" y="284" width="56" height="56" rx="13" fill="#343945"/>
+<g transform="translate(672 196) scale(0.0546875)"><rect x="0" y="0" width="1024" height="1024" rx="210" fill="#FF5A36"/><rect x="282" y="104" width="460" height="816" rx="92" fill="#15171C"/><rect x="330" y="160" width="364" height="704" rx="48" fill="#F5F1E8"/><path d="M436 372 V652 L652 512 Z" fill="#FF5A36"/></g>
+<path d="M744 224 H842" stroke="#FF5A36" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round"/>
+<rect x="860" y="44" width="196" height="412" rx="22" fill="#F5F1E8"/>
+<rect x="860" y="44" width="196" height="34" rx="22" fill="#E4DDCD"/>
+<rect x="860" y="62" width="196" height="16" rx="0" fill="#E4DDCD"/>
+<circle cx="1036" cy="61" r="5" fill="#5B606B"/>
+<circle cx="1018" cy="61" r="5" fill="#5B606B"/>
+<circle cx="1000" cy="61" r="5" fill="#5B606B"/>
+<rect x="878" y="94" width="96" height="12" rx="6" fill="#15171C"/>
+<rect x="878" y="122" width="160" height="160" rx="12" fill="#FF5A36"/>
+<path d="M936 172 V232 L984 202 Z" fill="#F5F1E8"/>
+<rect x="878" y="296" width="120" height="10" rx="5" fill="#5B606B"/>
+<rect x="878" y="314" width="76" height="10" rx="5" fill="#D8D1C2"/>
+<rect x="878" y="342" width="160" height="78" rx="12" fill="#E4DDCD"/>
+<rect x="928" y="436" width="60" height="5" rx="3" fill="#15171C"/>
+</svg>

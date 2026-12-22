@@ -1,0 +1,17 @@
+[package]
+name = "runapk"
+version = "0.1.0"
+edition = "2024"
+description = "Run Android apps on Windows, Mac and Linux, each from its own icon."
+license = "MIT"
+repository = "https://github.com/PascalAI2024/runapk"
+readme = "README.md"
+
+[dependencies]
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
