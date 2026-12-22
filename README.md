@@ -66,7 +66,7 @@ Edit `.runapk/settings.ini` in your home folder, then run `runapk stop` and `run
 |---|---|
 | Windows 10 and 11, Intel or AMD | Yes, Windows 11 |
 | Mac with an Apple chip | Yes, Mac mini M4 on macOS 27 |
-| Linux, Intel or AMD | Not yet |
+| Linux, Intel or AMD | Yes, Ubuntu, on every push |
 | Mac with an Intel chip | Not yet |
 
 A real run means `tools/smoke.sh` passed: start, open apps, make an icon, stop, and wake again.

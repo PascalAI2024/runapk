@@ -21,6 +21,8 @@ const IMAGE_KIND: &str = "google_apis_playstore";
 /// A healthy phone answers in well under a second.
 const QUICK: Duration = Duration::from_secs(5);
 const SLOW: Duration = Duration::from_secs(60);
+/// Waking takes about 5 s. Past this, the saved state is stuck and a full start is quicker.
+const WAKE: Duration = Duration::from_secs(25);
 const INSTALL: Duration = Duration::from_secs(900);
 
 #[derive(PartialEq)]
@@ -60,14 +62,19 @@ impl Device {
             State::Starting | State::Silent => None,
         };
         let deadline = Instant::now() + Duration::from_secs(self.settings.number("boot_timeout_s")?.into());
+        let waking = !cold && self.avd().join("snapshots/default_boot/snapshot.pb").is_file();
+        let began = Instant::now();
         let mut silent = 0;
         loop {
             match self.state() {
-                State::Ready => return Ok(true),
+                State::Ready => {
+                    self.join_wifi();
+                    return Ok(true);
+                }
                 State::Silent => silent += 1,
                 State::Off | State::Starting => silent = 0,
             }
-            if silent == 4 && !cold {
+            if !cold && (silent == 4 || waking && began.elapsed() > WAKE) {
                 println!("the phone is not responding, restarting it");
                 self.shut_down()?;
                 return self.start(true);
@@ -104,12 +111,30 @@ impl Device {
             .map_err(|e| format!("could not start the emulator: {e}"))
     }
 
+    /// The emulator's own network. After a full start Android may not join it by itself and would stay
+    /// on pretend mobile data, where the Play Store can hold back downloads.
+    fn join_wifi(&self) {
+        let join = "cmd wifi status | grep -q 'connected to' || cmd wifi connect-network AndroidWifi open";
+        let _ = self.adb_within(QUICK, &["shell", join]);
+    }
+
+    fn avd(&self) -> PathBuf {
+        self.home.join("avd").join(format!("{NAME}.avd"))
+    }
+
+    /// The emulator's process, from its own lock: a file, or on Windows a folder with the file in it.
+    fn process(&self) -> Option<u32> {
+        let lock = self.avd().join("hardware-qemu.ini.lock");
+        let text = fs::read_to_string(&lock).or_else(|_| fs::read_to_string(lock.join("pid"))).ok()?;
+        text.trim_matches(|c: char| !c.is_ascii_digit()).parse().ok().filter(|&pid| platform::is_emulator(pid))
+    }
+
     fn log_path(&self) -> PathBuf {
         self.home.join("emulator.log")
     }
 
     pub fn stop(&self) -> Res<()> {
-        if !self.online() {
+        if self.state() == State::Off {
             println!("already stopped");
             return Ok(());
         }
@@ -119,24 +144,36 @@ impl Device {
     }
 
     fn shut_down(&self) -> Res<()> {
-        self.adb(&["emu", "kill"])?;
-        let deadline = Instant::now() + Duration::from_secs(60);
-        while self.online() {
+        // Asked nicely, the emulator saves the phone's state first. A stuck one never answers.
+        let asked = matches!(self.adb_within(3 * QUICK, &["emu", "kill"]), Ok(Some(_)));
+        let deadline = Instant::now() + if asked { SLOW } else { Duration::ZERO };
+        loop {
+            let process = self.process();
+            if process.is_none() && !self.online() {
+                return Ok(());
+            }
             if Instant::now() > deadline {
-                return Err("Android is still shutting down".into());
+                process.into_iter().for_each(platform::end);
+            }
+            if Instant::now() > deadline + QUICK {
+                return Err("the emulator will not stop".into());
             }
             sleep(Duration::from_millis(250));
         }
-        Ok(())
     }
 
-    pub fn booted(&self) -> bool {
-        self.state() == State::Ready
+    pub fn status(&self) -> &'static str {
+        match self.state() {
+            State::Off => "stopped",
+            State::Starting => "starting",
+            State::Silent => "not responding",
+            State::Ready => "running",
+        }
     }
 
     fn state(&self) -> State {
         if !self.online() {
-            return State::Off;
+            return if self.process().is_some() { State::Starting } else { State::Off };
         }
         // The property alone is not enough: a phone that woke up badly still has it set.
         match self.adb_within(QUICK, &["shell", "getprop sys.boot_completed && service check package"]) {

@@ -82,7 +82,7 @@ fn run(args: &[String]) -> Res<()> {
             Ok(())
         }
         (Some("status"), []) => {
-            println!("{}", if Device::find()?.booted() { "running" } else { "stopped" });
+            println!("{}", Device::find()?.status());
             Ok(())
         }
         (None | Some("help" | "--help" | "-h"), _) => {

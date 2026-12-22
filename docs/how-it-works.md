@@ -17,7 +17,7 @@ stateDiagram-v2
 
 Asleep means the emulator is closed and its memory is saved on disk. Nothing of the phone keeps running.
 
-If the phone wakes up frozen, RunAPK notices after about 20 seconds and restarts it. Your apps and sign-ins stay.
+If the phone wakes up frozen, RunAPK notices within about 25 seconds and restarts it. Your apps and sign-ins stay.
 
 ## The code
 

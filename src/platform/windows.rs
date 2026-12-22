@@ -47,6 +47,18 @@ pub fn detach(cmd: &mut Command) {
     cmd.creation_flags(CREATE_NO_WINDOW | CREATE_NEW_PROCESS_GROUP);
 }
 
+/// Is this process an Android emulator? Its number may belong to another program by now.
+pub fn is_emulator(pid: u32) -> bool {
+    quiet(Path::new("tasklist"))
+        .args(["/NH", "/FI", &format!("PID eq {pid}"), "/FI", "IMAGENAME eq qemu-system*"])
+        .output()
+        .is_ok_and(|out| String::from_utf8_lossy(&out.stdout).contains("qemu-system"))
+}
+
+pub fn end(pid: u32) {
+    let _ = quiet(Path::new("taskkill")).args(["/F", "/PID", &pid.to_string()]).output();
+}
+
 pub fn sdk_folders(home: &Path) -> Vec<PathBuf> {
     vec![home.join("AppData/Local/Android/Sdk"), "C:/Android/sdk".into()]
 }
